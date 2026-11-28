@@ -17,7 +17,9 @@ MAPPER = {"rom": 0, "level3": 1, "castle": 2, "othello": 3, "terebi": 4,
 EXTRA = [("323f357f", "sega_315_5208", "extra", "loretta",
           "Loretta no Shouzou (J), CRC from GearSF7000 / Meka"),
          ("ea7fc2d5", "level3", "extra", "esalesman",
-          "Electronic Salesman (J) (Proto) (no-intro): reads RAM at 8000 from boot")]
+          "Electronic Salesman (J) (Proto) (no-intro): reads RAM at 8000 from boot"),
+         ("4abe82c7", "level3", "extra", "geranium",
+          "Geranium 3D demo (SC-3000 homebrew, SMS Power): variables at 8200")]
 
 rows = []
 for path in sys.argv[1:]:
